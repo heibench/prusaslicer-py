@@ -1,5 +1,13 @@
 # PrusaSlicer-Py
 
+> **Archived, December 2026.** I no longer need this package. PrusaSlicer 3
+> has a built-in MCP server that can change settings, slice and export, and its
+> own command line now validates config values and exits non-zero when slicing
+> fails. Both are in the
+> [3.0.0-beta1 release](https://github.com/prusa3d/PrusaSlicer/releases/tag/version_3.0.0-beta1);
+> 3.0 is still in beta as I write this. The code stays here to read and fork,
+> but it gets no more fixes.
+
 **PrusaSlicer-Py** is a Python toolkit for automating and extending PrusaSlicer functionality through its command-line interface (CLI). This project aims to simplify slicing workflows, customize G-code generation, and provide a flexible framework for integrating PrusaSlicer into Python-based workflows.
 
 ## Features
